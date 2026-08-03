@@ -73,3 +73,7 @@ git add .
 git commit -m "Actualización de la landing"
 git push origin main
 ```
+
+
+## Nota de compatibilidad Tailwind
+Las opacidades de color usan la sintaxis arbitraria de Tailwind 3.4 (por ejemplo `bg-white/[0.12]`) para evitar errores de `@apply`.

@@ -58,18 +58,18 @@ function App() {
               alt="Valeria Soto, estratega de marca personal"
               className="h-full w-full object-cover object-[72%_28%] opacity-70 md:object-[68%_35%]"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-black via-black/70 to-purple-900/25" />
+            <div className="absolute inset-0 bg-gradient-to-r from-black via-black/[0.70] to-purple-900/[0.25]" />
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_24%,rgba(141,85,231,.42),transparent_28%)]" />
           </div>
 
           <header className="relative z-30 px-4 pt-5 sm:px-7 lg:px-12">
-            <div className="mx-auto flex max-w-[1320px] items-center justify-between rounded-full border border-white/15 bg-black/25 px-4 py-3 backdrop-blur-xl sm:px-6">
+            <div className="mx-auto flex max-w-[1320px] items-center justify-between rounded-full border border-white/[0.15] bg-black/[0.25] px-4 py-3 backdrop-blur-xl sm:px-6">
               <button className="group flex items-center gap-3" onClick={() => scrollTo("#inicio")}>
-                <span className="grid h-9 w-9 place-items-center rounded-full border border-white/25 bg-white/10 text-sm font-bold">VS</span>
+                <span className="grid h-9 w-9 place-items-center rounded-full border border-white/[0.25] bg-white/[0.10] text-sm font-bold">VS</span>
                 <span className="font-display text-sm font-semibold tracking-tight sm:text-base">V/S Studio</span>
               </button>
 
-              <nav className="hidden items-center gap-6 text-sm text-white/78 lg:flex">
+              <nav className="hidden items-center gap-6 text-sm text-white/[0.78] lg:flex">
                 {navItems.map(([label, href]) => (
                   <button key={href} className="transition hover:text-white" onClick={() => scrollTo(href)}>
                     {label}
@@ -79,13 +79,13 @@ function App() {
 
               <button
                 onClick={() => setContactOpen(true)}
-                className="hidden items-center gap-2 rounded-full border border-white/25 bg-white/10 px-5 py-2.5 text-sm font-semibold transition hover:bg-white hover:text-black sm:flex"
+                className="hidden items-center gap-2 rounded-full border border-white/[0.25] bg-white/[0.10] px-5 py-2.5 text-sm font-semibold transition hover:bg-white hover:text-black sm:flex"
               >
                 Agenda una sesión <ArrowRight size={16} />
               </button>
 
               <button
-                className="grid h-10 w-10 place-items-center rounded-full border border-white/20 bg-white/10 lg:hidden"
+                className="grid h-10 w-10 place-items-center rounded-full border border-white/[0.20] bg-white/[0.10] lg:hidden"
                 onClick={() => setMenuOpen(true)}
                 aria-label="Abrir menú"
               >
@@ -96,14 +96,14 @@ function App() {
 
           <div className="relative z-10 mx-auto flex min-h-[760px] max-w-[1320px] flex-col justify-center px-5 pb-28 pt-24 sm:px-8 lg:min-h-[820px] lg:px-12 lg:pt-20">
             <div className="max-w-[760px]">
-              <span className="mb-5 inline-flex rounded-full border border-white/18 bg-white/8 px-4 py-2 text-xs font-semibold uppercase tracking-[.22em] text-white/72 backdrop-blur">
+              <span className="mb-5 inline-flex rounded-full border border-white/[0.18] bg-white/[0.08] px-4 py-2 text-xs font-semibold uppercase tracking-[.22em] text-white/[0.72] backdrop-blur">
                 Personal Branding · Executive Presence
               </span>
               <h1 className="max-w-[760px] font-display text-[clamp(3.15rem,8.2vw,7.4rem)] font-extrabold leading-[.92] tracking-[-.065em]">
                 Tu marca no necesita más ruido.
                 <span className="block text-purple-300">Necesita dirección.</span>
               </h1>
-              <p className="mt-7 max-w-[600px] text-base leading-7 text-white/70 sm:text-lg">
+              <p className="mt-7 max-w-[600px] text-base leading-7 text-white/[0.70] sm:text-lg">
                 Acompaño a profesionales, líderes y fundadores a convertir experiencia en posicionamiento,
                 visibilidad y oportunidades reales.
               </p>
@@ -118,19 +118,19 @@ function App() {
             </div>
           </div>
 
-          <div className="relative z-20 border-t border-white/12 bg-black/25 backdrop-blur-md">
+          <div className="relative z-20 border-t border-white/[0.12] bg-black/[0.25] backdrop-blur-md">
             <div className="mx-auto grid max-w-[1320px] grid-cols-2 gap-px lg:grid-cols-4">
               {stats.map((stat, idx) => {
                 const icons = [Users, TrendingUp, Star, Globe2];
                 const Icon = icons[idx];
                 return (
-                  <div key={stat.label} className="flex min-h-[112px] items-center gap-4 border-white/10 px-5 py-5 odd:border-r lg:border-r lg:last:border-r-0 sm:px-8">
-                    <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-white/15 bg-white/7">
+                  <div key={stat.label} className="flex min-h-[112px] items-center gap-4 border-white/[0.10] px-5 py-5 odd:border-r lg:border-r lg:last:border-r-0 sm:px-8">
+                    <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-white/[0.15] bg-white/[0.07]">
                       <Icon size={17} />
                     </span>
                     <div>
                       <strong className="block font-display text-2xl text-white sm:text-3xl">{stat.value}</strong>
-                      <span className="text-xs leading-4 text-white/55 sm:text-sm">{stat.label}</span>
+                      <span className="text-xs leading-4 text-white/[0.55] sm:text-sm">{stat.label}</span>
                     </div>
                   </div>
                 );
@@ -144,7 +144,7 @@ function App() {
             <p className="mb-8 font-display text-xl font-semibold text-purple-600 sm:text-2xl">Clientes y colaboraciones</p>
             <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-5 sm:gap-x-12">
               {clients.map((client) => (
-                <span key={client} className="text-sm font-bold tracking-[.12em] text-black/30 transition hover:text-purple-600 sm:text-base">
+                <span key={client} className="text-sm font-bold tracking-[.12em] text-black/[0.30] transition hover:text-purple-600 sm:text-base">
                   {client}
                 </span>
               ))}
@@ -159,12 +159,12 @@ function App() {
               <h2 className="section-title max-w-[780px]">
                 Estrategia para que tu nombre se convierta en una <span>marca reconocible.</span>
               </h2>
-              <p className="mt-7 max-w-[680px] text-base leading-7 text-black/58 sm:text-lg">
+              <p className="mt-7 max-w-[680px] text-base leading-7 text-black/[0.58] sm:text-lg">
                 Soy Valeria Soto, estratega de marca personal. Durante los últimos 9 años he trabajado con
                 ejecutivos, consultores, creativos y fundadores que tenían experiencia, pero no una narrativa clara
                 para comunicarla.
               </p>
-              <p className="mt-4 max-w-[680px] text-base leading-7 text-black/58 sm:text-lg">
+              <p className="mt-4 max-w-[680px] text-base leading-7 text-black/[0.58] sm:text-lg">
                 Mi enfoque une posicionamiento, contenido y presencia digital para construir una marca que se sienta
                 auténtica, se entienda rápido y abra conversaciones correctas.
               </p>
@@ -181,10 +181,10 @@ function App() {
                 <div className="overflow-hidden rounded-[28px] bg-black shadow-card">
                   <img src="/assets/book.webp" alt="Libro sobre estrategia de marca" className="h-[205px] w-full object-cover opacity-90" />
                 </div>
-                <div className="flex min-h-[205px] flex-col justify-between rounded-[28px] border border-black/7 bg-[#f8f6fb] p-6 shadow-card">
+                <div className="flex min-h-[205px] flex-col justify-between rounded-[28px] border border-black/[0.07] bg-[#f8f6fb] p-6 shadow-card">
                   <span className="text-xs font-semibold uppercase tracking-[.18em] text-purple-600">Enfoque</span>
                   <p className="font-display text-2xl font-bold leading-tight">Claridad antes que volumen. Relevancia antes que alcance.</p>
-                  <span className="text-sm text-black/45">Estrategia · narrativa · visibilidad</span>
+                  <span className="text-sm text-black/[0.45]">Estrategia · narrativa · visibilidad</span>
                 </div>
               </div>
             </div>
@@ -198,7 +198,7 @@ function App() {
                 <SectionEyebrow>Servicios</SectionEyebrow>
                 <h2 className="section-title max-w-[680px]">Servicios de marca personal <span>diseñados alrededor de ti.</span></h2>
               </div>
-              <p className="max-w-[360px] text-sm leading-6 text-black/50 sm:text-base">
+              <p className="max-w-[360px] text-sm leading-6 text-black/[0.50] sm:text-base">
                 Sesiones puntuales y procesos de acompañamiento para construir una marca con criterio y consistencia.
               </p>
             </div>
@@ -210,19 +210,19 @@ function App() {
                   className={`group overflow-hidden rounded-[26px] border p-4 transition duration-300 hover:-translate-y-1 hover:shadow-soft ${
                     service.featured
                       ? "border-purple-500 bg-purple-600 text-white"
-                      : "border-black/7 bg-white"
+                      : "border-black/[0.07] bg-white"
                   }`}
                 >
                   <div className="flex items-center justify-between">
-                    <span className={`rounded-full border px-3 py-1 text-xs ${service.featured ? "border-white/25 text-white/80" : "border-black/10 text-black/45"}`}>
+                    <span className={`rounded-full border px-3 py-1 text-xs ${service.featured ? "border-white/[0.25] text-white/[0.80]" : "border-black/[0.10] text-black/[0.45]"}`}>
                       {service.number}
                     </span>
-                    <span className={`grid h-9 w-9 place-items-center rounded-full border ${service.featured ? "border-white/20 bg-white text-purple-700" : "border-black/8"}`}>
+                    <span className={`grid h-9 w-9 place-items-center rounded-full border ${service.featured ? "border-white/[0.20] bg-white text-purple-700" : "border-black/[0.08]"}`}>
                       <ArrowRight size={15} />
                     </span>
                   </div>
                   <h3 className={`mt-5 font-display text-2xl font-bold leading-tight ${service.featured ? "text-white" : "text-ink"}`}>{service.title}</h3>
-                  <p className={`mt-3 min-h-[72px] text-sm leading-6 ${service.featured ? "text-white/68" : "text-black/50"}`}>{service.text}</p>
+                  <p className={`mt-3 min-h-[72px] text-sm leading-6 ${service.featured ? "text-white/[0.68]" : "text-black/[0.50]"}`}>{service.text}</p>
                   <div className="mt-5 overflow-hidden rounded-[20px]">
                     <img src={service.image} alt="" className="h-52 w-full object-cover transition duration-500 group-hover:scale-105" />
                   </div>
@@ -251,15 +251,15 @@ function App() {
                       key={item.title}
                       onClick={() => setActiveStep(idx)}
                       className={`w-full rounded-[18px] border px-5 py-5 text-left transition ${
-                        isActive ? "border-ink bg-ink text-white shadow-card" : "border-black/7 bg-white hover:border-purple-200 hover:bg-purple-50/40"
+                        isActive ? "border-ink bg-ink text-white shadow-card" : "border-black/[0.07] bg-white hover:border-purple-200 hover:bg-purple-50/[0.40]"
                       }`}
                     >
                       <span className="flex items-start justify-between gap-5">
                         <span>
                           <strong className={`block font-display text-base sm:text-lg ${isActive ? "text-white" : "text-ink"}`}>{item.title}</strong>
-                          {isActive && <span className="mt-2 block max-w-[520px] text-sm leading-6 text-white/62">{item.text}</span>}
+                          {isActive && <span className="mt-2 block max-w-[520px] text-sm leading-6 text-white/[0.62]">{item.text}</span>}
                         </span>
-                        <span className={`mt-0.5 grid h-8 w-8 shrink-0 place-items-center rounded-full border ${isActive ? "border-white/18 bg-white text-black" : "border-black/10"}`}>
+                        <span className={`mt-0.5 grid h-8 w-8 shrink-0 place-items-center rounded-full border ${isActive ? "border-white/[0.18] bg-white text-black" : "border-black/[0.10]"}`}>
                           <ChevronRight size={15} />
                         </span>
                       </span>
@@ -270,11 +270,11 @@ function App() {
 
               <div className="relative min-h-[480px] overflow-hidden rounded-[30px] bg-black shadow-soft">
                 <img src="/assets/identity.webp" alt="Proceso de estrategia de marca" className="absolute inset-0 h-full w-full object-cover opacity-75" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-purple-700/15" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/[0.20] to-purple-700/[0.15]" />
                 <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8">
                   <span className="text-xs font-semibold uppercase tracking-[.18em] text-purple-300">Paso {activeStep + 1}</span>
                   <h3 className="mt-2 max-w-[520px] font-display text-3xl font-bold text-white sm:text-4xl">{activeProcess.title}</h3>
-                  <p className="mt-3 max-w-[560px] text-sm leading-6 text-white/65 sm:text-base">{activeProcess.text}</p>
+                  <p className="mt-3 max-w-[560px] text-sm leading-6 text-white/[0.65] sm:text-base">{activeProcess.text}</p>
                 </div>
               </div>
             </div>
@@ -288,16 +288,16 @@ function App() {
               className="group relative block w-full overflow-hidden rounded-[32px] bg-black text-left shadow-soft"
             >
               <img src="/assets/laptop.webp" alt="Behind the scenes de estrategia de marca" className="h-[360px] w-full object-cover opacity-75 transition duration-500 group-hover:scale-[1.02] sm:h-[520px]" />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent" />
-              <span className="absolute left-1/2 top-1/2 grid h-20 w-20 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white/20 bg-white/90 text-black shadow-xl transition group-hover:scale-110">
+              <div className="absolute inset-0 bg-gradient-to-t from-black/[0.85] via-black/[0.10] to-transparent" />
+              <span className="absolute left-1/2 top-1/2 grid h-20 w-20 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white/[0.20] bg-white/[0.90] text-black shadow-xl transition group-hover:scale-110">
                 <Play size={26} fill="currentColor" />
               </span>
               <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-6 sm:p-9">
                 <div>
-                  <span className="text-xs uppercase tracking-[.18em] text-white/55">Behind the strategy</span>
+                  <span className="text-xs uppercase tracking-[.18em] text-white/[0.55]">Behind the strategy</span>
                   <p className="mt-2 max-w-[560px] font-display text-2xl font-bold text-white sm:text-4xl">Cómo convierto experiencia profesional en una marca con dirección.</p>
                 </div>
-                <span className="hidden rounded-full border border-white/20 px-4 py-2 text-sm text-white/80 sm:block">Ver presentación</span>
+                <span className="hidden rounded-full border border-white/[0.20] px-4 py-2 text-sm text-white/[0.80] sm:block">Ver presentación</span>
               </div>
             </button>
           </div>
@@ -311,11 +311,11 @@ function App() {
             </div>
             <div className="grid gap-5 md:grid-cols-3">
               {articles.map((article) => (
-                <article key={article.title} className="group rounded-[24px] border border-black/7 bg-white p-4 shadow-card transition hover:-translate-y-1">
+                <article key={article.title} className="group rounded-[24px] border border-black/[0.07] bg-white p-4 shadow-card transition hover:-translate-y-1">
                   <div className="overflow-hidden rounded-[18px]">
                     <img src={article.image} alt="" className="h-56 w-full object-cover transition duration-500 group-hover:scale-105" />
                   </div>
-                  <span className="mt-5 block text-xs font-semibold uppercase tracking-[.14em] text-black/35">{article.date}</span>
+                  <span className="mt-5 block text-xs font-semibold uppercase tracking-[.14em] text-black/[0.35]">{article.date}</span>
                   <h3 className="mt-2 font-display text-xl font-bold leading-tight sm:text-2xl">{article.title}</h3>
                   <button className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-purple-700">Leer insight <ArrowRight size={15} /></button>
                 </article>
@@ -325,9 +325,9 @@ function App() {
         </section>
 
         <section className="overflow-hidden bg-white px-5 pb-0 pt-24 sm:px-8 lg:px-12 lg:pt-28">
-          <div className="mx-auto max-w-[1320px] border-t border-black/10 pt-9">
+          <div className="mx-auto max-w-[1320px] border-t border-black/[0.10] pt-9">
             <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-              <nav className="flex flex-wrap gap-x-7 gap-y-3 text-sm text-black/52">
+              <nav className="flex flex-wrap gap-x-7 gap-y-3 text-sm text-black/[0.52]">
                 {navItems.map(([label, href]) => (
                   <button key={href} onClick={() => scrollTo(href)} className="hover:text-purple-700">{label}</button>
                 ))}
@@ -335,12 +335,12 @@ function App() {
               <a href={`mailto:${profile.email}`} className="inline-flex items-center gap-2 text-sm font-semibold"><Mail size={16} /> {profile.email}</a>
             </div>
 
-            <div className="mt-12 flex items-end gap-4 overflow-hidden border-b border-black/10 pb-5">
+            <div className="mt-12 flex items-end gap-4 overflow-hidden border-b border-black/[0.10] pb-5">
               <h2 className="whitespace-nowrap font-display text-[clamp(5rem,17vw,14rem)] font-extrabold leading-[.75] tracking-[-.085em] text-black">Valeria</h2>
-              <span className="whitespace-nowrap font-display text-[clamp(5rem,17vw,14rem)] font-extrabold leading-[.75] tracking-[-.085em] text-black/18">Soto</span>
+              <span className="whitespace-nowrap font-display text-[clamp(5rem,17vw,14rem)] font-extrabold leading-[.75] tracking-[-.085em] text-black/[0.18]">Soto</span>
             </div>
 
-            <div className="flex flex-col gap-5 py-7 text-xs text-black/45 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex flex-col gap-5 py-7 text-xs text-black/[0.45] sm:flex-row sm:items-center sm:justify-between">
               <span>© 2026 Valeria Soto Studio</span>
               <div className="flex items-center gap-4">
                 <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={17} /></a>
@@ -353,11 +353,11 @@ function App() {
       </main>
 
       {menuOpen && (
-        <div className="fixed inset-0 z-50 bg-black/65 p-4 backdrop-blur-sm lg:hidden" onClick={() => setMenuOpen(false)}>
+        <div className="fixed inset-0 z-50 bg-black/[0.65] p-4 backdrop-blur-sm lg:hidden" onClick={() => setMenuOpen(false)}>
           <div className="ml-auto w-full max-w-sm rounded-[28px] bg-white p-5 shadow-2xl" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-center justify-between">
               <strong className="font-display text-lg">V/S Studio</strong>
-              <button className="grid h-10 w-10 place-items-center rounded-full border border-black/10" onClick={() => setMenuOpen(false)} aria-label="Cerrar menú"><X size={18} /></button>
+              <button className="grid h-10 w-10 place-items-center rounded-full border border-black/[0.10]" onClick={() => setMenuOpen(false)} aria-label="Cerrar menú"><X size={18} /></button>
             </div>
             <nav className="mt-7 grid gap-2">
               {navItems.map(([label, href]) => (
@@ -383,7 +383,7 @@ function App() {
             <div className="p-6 text-white sm:p-8">
               <span className="text-xs uppercase tracking-[.18em] text-purple-300">Video demo</span>
               <h3 className="mt-2 font-display text-2xl font-bold sm:text-3xl">Behind the strategy</h3>
-              <p className="mt-3 max-w-2xl text-sm leading-6 text-white/60">Este bloque está preparado para reemplazarse por un video real de YouTube, Vimeo o una pieza de presentación del profesional.</p>
+              <p className="mt-3 max-w-2xl text-sm leading-6 text-white/[0.60]">Este bloque está preparado para reemplazarse por un video real de YouTube, Vimeo o una pieza de presentación del profesional.</p>
             </div>
           </div>
         </Modal>
@@ -395,8 +395,8 @@ function App() {
             <div className="bg-ink p-7 text-white sm:p-9">
               <span className="text-xs font-semibold uppercase tracking-[.18em] text-purple-300">Contacto</span>
               <h3 className="mt-3 font-display text-3xl font-bold text-white">Cuéntame qué quieres construir.</h3>
-              <p className="mt-4 text-sm leading-6 text-white/58">El formulario abre tu cliente de correo con el mensaje listo. Es una solución 100% frontend.</p>
-              <ul className="mt-7 space-y-3 text-sm text-white/70">
+              <p className="mt-4 text-sm leading-6 text-white/[0.58]">El formulario abre tu cliente de correo con el mensaje listo. Es una solución 100% frontend.</p>
+              <ul className="mt-7 space-y-3 text-sm text-white/[0.70]">
                 <li className="flex items-center gap-2"><CheckCircle2 size={16} className="text-purple-300" /> Respuesta en 1–2 días hábiles</li>
                 <li className="flex items-center gap-2"><CheckCircle2 size={16} className="text-purple-300" /> Sesiones online</li>
                 <li className="flex items-center gap-2"><CheckCircle2 size={16} className="text-purple-300" /> Latinoamérica</li>
@@ -419,17 +419,17 @@ function App() {
 
 function SectionEyebrow({ children }: { children: ReactNode }) {
   return (
-    <div className="mb-4 flex items-center gap-3 text-xs font-semibold uppercase tracking-[.16em] text-black/50">
-      <span className="h-px w-8 bg-black/45" /> {children}
+    <div className="mb-4 flex items-center gap-3 text-xs font-semibold uppercase tracking-[.16em] text-black/[0.50]">
+      <span className="h-px w-8 bg-black/[0.45]" /> {children}
     </div>
   );
 }
 
 function Modal({ children, onClose }: { children: ReactNode; onClose: () => void }) {
   return (
-    <div className="fixed inset-0 z-[70] grid place-items-center overflow-y-auto bg-black/65 p-4 backdrop-blur-sm" onClick={onClose}>
+    <div className="fixed inset-0 z-[70] grid place-items-center overflow-y-auto bg-black/[0.65] p-4 backdrop-blur-sm" onClick={onClose}>
       <div className="relative w-full max-w-4xl" onClick={(e) => e.stopPropagation()}>
-        <button onClick={onClose} className="absolute right-3 top-3 z-10 grid h-10 w-10 place-items-center rounded-full bg-white/90 text-black shadow" aria-label="Cerrar">
+        <button onClick={onClose} className="absolute right-3 top-3 z-10 grid h-10 w-10 place-items-center rounded-full bg-white/[0.90] text-black shadow" aria-label="Cerrar">
           <X size={18} />
         </button>
         {children}

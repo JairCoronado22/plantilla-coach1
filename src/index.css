@@ -45,7 +45,7 @@ button, a {
   }
 
   .btn-ghost-dark {
-    @apply inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/12;
+    @apply inline-flex min-h-12 items-center justify-center rounded-full border border-white/[0.25] bg-white/[0.05] px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/[0.12];
   }
 
   .btn-purple {
@@ -53,11 +53,11 @@ button, a {
   }
 
   .field-label {
-    @apply grid gap-2 text-sm font-semibold text-black/70;
+    @apply grid gap-2 text-sm font-semibold text-black/[0.70];
   }
 
   .field-input {
-    @apply w-full rounded-2xl border border-black/10 bg-[#faf9fb] px-4 py-3.5 text-sm font-normal text-black outline-none transition placeholder:text-black/30 focus:border-purple-400 focus:ring-4 focus:ring-purple-100;
+    @apply w-full rounded-2xl border border-black/[0.10] bg-[#faf9fb] px-4 py-3.5 text-sm font-normal text-black outline-none transition placeholder:text-black/[0.30] focus:border-purple-400 focus:ring-4 focus:ring-purple-100;
   }
 }
 
