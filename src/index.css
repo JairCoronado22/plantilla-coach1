@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #17151c;
+  background: #d9d4f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 8% 20%, rgba(123, 87, 213, .24), transparent 25%),
+    linear-gradient(180deg, #e8e4f9, #c8b9f0);
+}
+
+button, a, input, textarea {
+  font: inherit;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer components {
+  .section-title {
+    @apply font-display text-[clamp(2.45rem,5.1vw,4.9rem)] font-bold leading-[1.01] tracking-[-.055em] text-ink;
+  }
+
+  .section-title span {
+    @apply text-purple-600;
+  }
+
+  .btn-light {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-semibold text-black transition hover:-translate-y-0.5 hover:bg-purple-100;
+  }
+
+  .btn-ghost-dark {
+    @apply inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/12;
+  }
+
+  .btn-purple {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-purple-600 px-5 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-purple-700;
+  }
+
+  .field-label {
+    @apply grid gap-2 text-sm font-semibold text-black/70;
+  }
+
+  .field-input {
+    @apply w-full rounded-2xl border border-black/10 bg-[#faf9fb] px-4 py-3.5 text-sm font-normal text-black outline-none transition placeholder:text-black/30 focus:border-purple-400 focus:ring-4 focus:ring-purple-100;
+  }
+}
+
+@media (max-width: 640px) {
+  .section-title {
+    letter-spacing: -0.045em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
